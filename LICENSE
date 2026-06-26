@@ -1,0 +1,37 @@
+Impact Vision XR Source-Available Personal Viewing License v1.0
+
+Copyright (c) 2026 Alireza Mohebbi. All rights reserved.
+
+This is not an open-source license.
+
+Permission is granted to view, clone, and run this repository only for personal
+learning, private experimentation, and non-commercial demonstration.
+
+You may not, without explicit written permission from the copyright holder:
+
+1. use this software, source code, project structure, visual design, gesture
+   logic, or documentation in any commercial product, paid service, client work,
+   SaaS product, monetized video/course, startup, university submission by a
+   different author, portfolio project by a different author, or paid freelance
+   work;
+2. redistribute, sublicense, sell, rent, host, publish a modified fork, or offer
+   this software as a downloadable package or hosted application;
+3. remove author attribution, copyright notices, license notices, required
+   notices, or project branding;
+4. train, fine-tune, benchmark, or generate derivative AI/software products from
+   this codebase or documentation;
+5. claim authorship of the software or present it as your original work.
+
+Limited permission is granted to create private local modifications for personal
+learning only, provided those modifications are not published, distributed,
+commercialized, or used to compete with the original project.
+
+Any use not explicitly allowed above is prohibited. For commercial licensing,
+collaboration, publishing permission, or educational usage beyond personal study,
+contact the copyright holder.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE
+SOFTWARE OR ITS USE.

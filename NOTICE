@@ -1,0 +1,9 @@
+Impact Vision XR
+Copyright (c) 2026 Alireza Mohebbi. All rights reserved.
+
+Required Notice: This repository is source-available for personal learning only.
+It is not open source. Commercial use, redistribution, public forks with modified
+code, course packaging, and reuse in other products require written permission.
+
+This project depends on third-party packages including OpenCV and MediaPipe.
+Those packages are governed by their own licenses.
