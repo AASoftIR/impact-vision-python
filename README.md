@@ -239,8 +239,4 @@ git push -u origin main
 
 Because the license is restrictive, GitHub may not label this as an open-source project. That is intentional.
 
----
 
-## Legal note
-
-This repository uses a custom source-available license. It is designed to make reuse difficult without your permission, but it is not legal advice. For serious commercial protection, ask a lawyer to review the license text before publishing.
